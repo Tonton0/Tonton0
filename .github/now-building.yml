@@ -20,13 +20,13 @@ items:
     name: COMPANION
     repo: Christophe-VB/companion-dev
     pin: true
-    desc: "UI web pour Claude Code à distance (ZeroTier + 2FA), v0.95.0"
+    desc: "fork personnalisé de The Companion (MIT) : Claude Code à distance, ZeroTier + 2FA"
 
   - status: 🟢
     name: Simtaux
     repo: Christophe-VB/Simtaux
     pin: true
-    desc: "simulateurs financiers Next.js 16, calculs exacts Decimal.js, v1.7.2"
+    desc: "simulateurs financiers en ligne (simtaux.com), Next.js 16, calculs décimaux"
 
   - status: 🟢
     name: vbcreation.io
@@ -38,7 +38,7 @@ items:
     name: vbcreation-social
     repo: Christophe-VB/vbcreation-social
     pin: true
-    desc: "suite multi-réseaux pilotée par Claude SDK local"
+    desc: "rédaction et planification multi-réseaux (5 réseaux), Claude Agent SDK local"
 
   # Repo hébergé dans l'organisation vonboss-paperclip : le token du profil ne le voit pas.
   - status: 🟢
@@ -69,4 +69,4 @@ items:
     name: GestionChantier Pro
     repo: Christophe-VB/GestionChantier_Pro
     pin: true
-    desc: "SaaS BTP suisse multi-tenant, mobile terrain offline-first, en conception"
+    desc: "SaaS BTP suisse multi-tenant : spécifications et prototypes, en conception"
