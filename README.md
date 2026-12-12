@@ -35,10 +35,10 @@ mesurables, des audits OWASP qui passent.
 
 <!-- BUILDING:START -->
 ```log
-[ RUN ] COMPANION            fork personnalisé de The Companion (MIT) : Claude Code à distance, ZeroTier + 2FA
-[ RUN ] Simtaux              simulateurs financiers en ligne (simtaux.com), Next.js 16, calculs décimaux
+[ RUN ] COMPANION            fork adapté de The Companion (MIT) : Claude Code à distance, 2FA
+[ RUN ] Simtaux              simulateurs financiers en ligne (simtaux.com), calculs décimaux
 [ RUN ] vbcreation.io        site vitrine Next.js 16, itération continue
-[ RUN ] vbcreation-social    rédaction et planification multi-réseaux (5 réseaux), Claude Agent SDK local
+[ RUN ] vbcreation-social    contenus multi-réseaux (5 réseaux) via Claude Agent SDK local
 [ RUN ] SwyftSite            refonte de sites TPE FR/UK, produit construit par la flotte Paperclip
 [ RUN ] VBPaperclip          superviseur d'instances Paperclip, orchestration multi-entreprises
 [WORK ] Engramme             agent de connaissance local-first, wiki Markdown exposé via MCP
