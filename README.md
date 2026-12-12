@@ -35,15 +35,15 @@ mesurables, des audits OWASP qui passent.
 
 <!-- BUILDING:START -->
 ```log
-[ RUN ] COMPANION            UI web pour Claude Code à distance (ZeroTier + 2FA), v0.95.0
-[ RUN ] Simtaux              simulateurs financiers Next.js 16, calculs exacts Decimal.js, v1.7.2
+[ RUN ] COMPANION            fork personnalisé de The Companion (MIT) : Claude Code à distance, ZeroTier + 2FA
+[ RUN ] Simtaux              simulateurs financiers en ligne (simtaux.com), Next.js 16, calculs décimaux
 [ RUN ] vbcreation.io        site vitrine Next.js 16, itération continue
-[ RUN ] vbcreation-social    suite multi-réseaux pilotée par Claude SDK local
+[ RUN ] vbcreation-social    rédaction et planification multi-réseaux (5 réseaux), Claude Agent SDK local
 [ RUN ] SwyftSite            refonte de sites TPE FR/UK, produit construit par la flotte Paperclip
 [ RUN ] VBPaperclip          superviseur d'instances Paperclip, orchestration multi-entreprises
 [WORK ] Engramme             agent de connaissance local-first, wiki Markdown exposé via MCP
 [ R&D ] CortiA               bot de trading crypto, 13 microservices FastAPI
-[ R&D ] GestionChantier Pro  SaaS BTP suisse multi-tenant, mobile terrain offline-first, en conception
+[ R&D ] GestionChantier Pro  SaaS BTP suisse multi-tenant : spécifications et prototypes, en conception
 ```
 
 <sub>Section régénérée automatiquement depuis .github/now-building.yml</sub>
