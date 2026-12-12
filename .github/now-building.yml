@@ -20,13 +20,13 @@ items:
     name: COMPANION
     repo: Christophe-VB/companion-dev
     pin: true
-    desc: "fork personnalisé de The Companion (MIT) : Claude Code à distance, ZeroTier + 2FA"
+    desc: "fork adapté de The Companion (MIT) : Claude Code à distance, 2FA"
 
   - status: 🟢
     name: Simtaux
     repo: Christophe-VB/Simtaux
     pin: true
-    desc: "simulateurs financiers en ligne (simtaux.com), Next.js 16, calculs décimaux"
+    desc: "simulateurs financiers en ligne (simtaux.com), calculs décimaux"
 
   - status: 🟢
     name: vbcreation.io
@@ -38,7 +38,7 @@ items:
     name: vbcreation-social
     repo: Christophe-VB/vbcreation-social
     pin: true
-    desc: "rédaction et planification multi-réseaux (5 réseaux), Claude Agent SDK local"
+    desc: "contenus multi-réseaux (5 réseaux) via Claude Agent SDK local"
 
   # Repo hébergé dans l'organisation vonboss-paperclip : le token du profil ne le voit pas.
   - status: 🟢
