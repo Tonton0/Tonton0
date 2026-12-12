@@ -143,13 +143,6 @@ MÉTHODE   = cadrage · architecture · pilotage · tests · revues de sécurit�
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Christophe-VB/Christophe-VB/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Christophe-VB/Christophe-VB/output/github-snake.svg" alt="Animation de mes contributions GitHub" />
-  </picture>
-</p>
-
 <br/>
 
 ```bash
